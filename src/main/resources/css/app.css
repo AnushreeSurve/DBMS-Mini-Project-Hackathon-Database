@@ -1,0 +1,25 @@
+/* =======================
+   SIDEBAR NAVIGATION STYLE
+   ======================= */
+.nav-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-pref-width: 200px;
+}
+
+.nav-btn:hover {
+    -fx-background-color: #0A1172; /* subtle hover effect */
+    -fx-text-fill: #FFD700;        /* gold on hover */
+}
+
+/* Make table text visible */
+.table-cell {
+    -fx-text-fill: black; /* Makes text visible */
+}
+
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #0A1172;
+}
+

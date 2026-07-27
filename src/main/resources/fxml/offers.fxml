@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controller.OffersController"
+            prefWidth="800" prefHeight="450"
+            style="-fx-background-color:white;">
+    <TableView fx:id="table" layoutX="20" layoutY="20" prefWidth="760" prefHeight="410"
+               style="-fx-border-color:#0A1172; -fx-border-width:2;">
+        <columns>
+            <TableColumn fx:id="colId" text="Hackathon ID" prefWidth="100"/>
+            <TableColumn fx:id="colTrackId" text="Track ID" prefWidth="200"/>
+            <TableColumn fx:id="colPrize" text="Prize Money" prefWidth="200"/>
+            <TableColumn fx:id="colPS" text="Problem Statement" prefWidth="150"/>
+        </columns>
+    </TableView>
+</AnchorPane>

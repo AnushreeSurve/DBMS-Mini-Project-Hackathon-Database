@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controller.SubmissionController"
+            prefWidth="800" prefHeight="450"
+            style="-fx-background-color:white;">
+    <TableView fx:id="table" layoutX="20" layoutY="20" prefWidth="760" prefHeight="410"
+               style="-fx-border-color:#0A1172; -fx-border-width:2;">
+        <columns>
+            <TableColumn fx:id="colId" text="Submission ID" prefWidth="120"/>
+            <TableColumn fx:id="colTitle" text="Project Title" prefWidth="120"/>
+            <TableColumn fx:id="colLink" text="Link" prefWidth="250"/>
+            <TableColumn fx:id="colTime" text="Submission Time" prefWidth="150"/>
+            <TableColumn fx:id="colTeam" text="Team ID" prefWidth="120"/>
+        </columns>
+    </TableView>
+</AnchorPane>

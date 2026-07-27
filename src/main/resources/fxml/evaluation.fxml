@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controller.EvaluationController"
+            prefWidth="850" prefHeight="450"
+            style="-fx-background-color:white;">
+    <TableView fx:id="table" layoutX="20" layoutY="20" prefWidth="810" prefHeight="410"
+               style="-fx-border-color:#0A1172; -fx-border-width:2;">
+        <columns>
+            <TableColumn fx:id="colId" text="Evaluation ID" prefWidth="120"/>
+            <TableColumn fx:id="colScore" text="Score" prefWidth="100"/>
+            <TableColumn fx:id="colSubmission" text="Submission ID" prefWidth="120"/>
+        </columns>
+    </TableView>
+</AnchorPane>

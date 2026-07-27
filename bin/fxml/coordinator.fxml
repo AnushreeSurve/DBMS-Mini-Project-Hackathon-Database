@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controller.CoordinatorController"
+            prefWidth="500" prefHeight="400"
+            style="-fx-background-color:white;">
+    <TableView fx:id="table" layoutX="20" layoutY="20" prefWidth="460" prefHeight="360"
+               style="-fx-border-color:#0A1172; -fx-border-width:2;">
+        <columns>
+            <TableColumn fx:id="colId" text="Coordinator ID" prefWidth="150"/>
+            <TableColumn fx:id="colContact" text="Contact" prefWidth="300"/>
+        </columns>
+    </TableView>
+</AnchorPane>

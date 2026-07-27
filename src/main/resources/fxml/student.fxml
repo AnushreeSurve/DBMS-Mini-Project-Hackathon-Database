@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.StudentController"
+            prefWidth="900" prefHeight="600">
+
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="15" style="-fx-padding:15; -fx-background-color:#112D4E;">
+            <Label text="👩‍🎓 Student Management" textFill="white" style="-fx-font-size:20; -fx-font-weight:bold;" />
+            <Button text="➕ Add Student" onAction="#showAddStudentDialog"
+                    style="-fx-background-color:white; -fx-text-fill:#112D4E; -fx-font-weight:bold;"/>
+        </HBox>
+    </top>
+
+    <center>
+        <TableView fx:id="studentTable" prefWidth="700" prefHeight="400" style="-fx-padding:15;">
+            <columns>
+                <TableColumn fx:id="colRoll" text="Roll No" prefWidth="80"/>
+                <TableColumn fx:id="colName" text="Name" prefWidth="150"/>
+                <TableColumn fx:id="colEmail" text="Email" prefWidth="180"/>
+                <TableColumn fx:id="colCollege" text="College" prefWidth="150"/>
+                <TableColumn fx:id="colTeam" text="Team ID" prefWidth="80"/>
+            </columns>
+        </TableView>
+    </center>
+
+    <bottom>
+        <HBox spacing="10" alignment="CENTER" style="-fx-padding:15;">
+            <Button text="✏️ Update" onAction="#updateStudent" />
+            <Button text="🗑️ Delete" onAction="#deleteStudent" />
+            <TextField fx:id="searchField" promptText="Search by Name" />
+            <Button text="🔍 Search" onAction="#searchStudent" />
+          
+        </HBox>
+    </bottom>
+</BorderPane>

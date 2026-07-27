@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.TrackController" prefWidth="800" prefHeight="600">
+    <VBox spacing="10" alignment="CENTER" AnchorPane.topAnchor="10" AnchorPane.leftAnchor="10" AnchorPane.rightAnchor="10" AnchorPane.bottomAnchor="10">
+        <HBox spacing="10">
+            <TextField fx:id="searchField" promptText="Search Track by Name..." />
+            <Button text="Search" onAction="#searchTrack"/>
+            <Button text="Refresh" onAction="#refreshTable"/>
+            <Button text="Add Track" onAction="#showAddTrackDialog"/>
+            <Button text="Update" onAction="#updateTrack"/>
+            <Button text="Delete" onAction="#deleteTrack"/>
+        </HBox>
+
+        <TableView fx:id="trackTable" prefHeight="500">
+            <columns>
+                <TableColumn fx:id="colId" text="Track ID" prefWidth="150"/>
+                <TableColumn fx:id="colName" text="Track Name" prefWidth="300"/>
+                <TableColumn fx:id="colHackathonId" text="Hackathon ID" prefWidth="150"/>
+                <TableColumn fx:id="colDescription" text="Description" prefWidth="300"/>
+            </columns>
+        </TableView>
+    </VBox>
+</AnchorPane>

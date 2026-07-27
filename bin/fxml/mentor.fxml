@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controller.MentorController"
+            prefWidth="850" prefHeight="450"
+            style="-fx-background-color:white;">
+    <TableView fx:id="table" layoutX="20" layoutY="20" prefWidth="810" prefHeight="410"
+               style="-fx-border-color:#0A1172; -fx-border-width:2;">
+        <columns>
+            <TableColumn fx:id="colId" text="Mentor ID" prefWidth="80"/>
+            <TableColumn fx:id="colName" text="Name" prefWidth="160"/>
+            <TableColumn fx:id="colExpertise" text="Expertise" prefWidth="160"/>
+            <TableColumn fx:id="colEmail" text="Email" prefWidth="200"/>
+        </columns>
+    </TableView>
+</AnchorPane>
